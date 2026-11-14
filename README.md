@@ -26,4 +26,4 @@ This is a learning and interview-preparation repository. The DP roadmap is a ref
 
 ## Related repository
 
-For introductory Java exercises, arrays, strings, matrix problems, and programming fundamentals, see [Java DSA Practice](https://github.com/ayushpainuly1234-ui/java-dsa-practice).
+For introductory Java exercises, arrays, strings, matrix problems, and programming fundamentals, see [Java DSA Practice](https://github.com/ujjwal-painuly/java-dsa-practice).
