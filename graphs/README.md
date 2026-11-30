@@ -30,7 +30,7 @@ Java practice implementations for graph representations, traversal, connectivity
 - [alien.java](alien.java)
 - [aliendictionary.java](aliendictionary.java)
 - [courseseheduleiv.java](courseseheduleiv.java)
-- [leetcode1203.java](leetcode1203.java)
+- [Sort Items Problem Notes](SORT_ITEMS_PROBLEM_NOTES.md)
 
 ## Other graph exercises and problem notes
 
@@ -39,9 +39,13 @@ Java practice implementations for graph representations, traversal, connectivity
 - [Additional Graph Practice Checklist](GRAPH_PRACTICE_CHECKLIST.md)
 - [loudandrich.java](loudandrich.java)
 - [mapgraphunderstand.java](mapgraphunderstand.java)
-- [patternfaang.java](patternfaang.java)
+- [FAANG Pattern Practice Roadmap](PATTERN_PRACTICE_ROADMAP.md)
 - [solve.java](solve.java)
 - [sourcetotarget.java](sourcetotarget.java)
+
+## Work in progress
+
+- [Sort Items attempt (unfinished draft)](drafts/SORT_ITEMS_ATTEMPT.md) — preserved as a draft, not a verified solution.
 
 ## Practice workflow
 
