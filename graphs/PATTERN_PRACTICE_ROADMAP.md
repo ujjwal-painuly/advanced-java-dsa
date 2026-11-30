@@ -1,3 +1,7 @@
+# FAANG Pattern Practice Roadmap
+
+A categorized problem checklist for interview practice. This is a roadmap, not a claim that every listed problem is solved.
+
 1. Sliding Window (35 Questions)
 LC 643 — Maximum Average Subarray I
 LC 1456 — Maximum Number of Vowels in a Substring

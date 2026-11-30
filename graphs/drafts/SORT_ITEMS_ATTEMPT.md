@@ -1,3 +1,8 @@
+# Sort Items by Groups Respecting Dependencies — Draft
+
+> Status: **unfinished and not verified**. This is a preserved practice attempt, not a working solution. It is intentionally kept outside the compilable source set so it is not mistaken for a completed implementation.
+
+```java
 class Solution {
     public class Edge{
         int src;
@@ -121,3 +126,4 @@ class Solution {
 
     }
 }
+```

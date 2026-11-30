@@ -1,3 +1,8 @@
+# Course Schedule IV — Draft Attempt
+
+> Status: **unfinished and not verified**. This LeetCode-style attempt contains unresolved syntax and logic issues. It is preserved as a draft, not a runnable solution.
+
+```java
 class Solution {
     public class Edge{
         int src;
@@ -60,3 +65,4 @@ class Solution {
 
     }
 }
+```

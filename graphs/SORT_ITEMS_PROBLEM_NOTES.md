@@ -1,3 +1,7 @@
+# Sort Items by Groups Respecting Dependencies
+
+These are study notes and a short problem statement snapshot, not a Java source file.
+
 1203. Sort Items by Groups Respecting Dependencies
 Hard
 Topics

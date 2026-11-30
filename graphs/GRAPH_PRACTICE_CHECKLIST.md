@@ -1,3 +1,7 @@
+# Additional Graph Practice Checklist
+
+This file is a study checklist, not a Java program. It is retained as Markdown so it can be read without being sent to the Java compiler.
+
 🟢 1️⃣ BFS / DFS (Basics + Grid)
 
 LC 200 – Number of Islands
