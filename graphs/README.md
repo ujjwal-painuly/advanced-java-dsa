@@ -36,7 +36,7 @@ Java practice implementations for graph representations, traversal, connectivity
 
 - [bank.java](bank.java)
 - [Graph Practice Roadmap](GRAPH_QUESTION_LIST.md)
-- [graphquetion120.java](graphquetion120.java)
+- [Additional Graph Practice Checklist](GRAPH_PRACTICE_CHECKLIST.md)
 - [loudandrich.java](loudandrich.java)
 - [mapgraphunderstand.java](mapgraphunderstand.java)
 - [patternfaang.java](patternfaang.java)
