@@ -45,6 +45,31 @@ public class dijkstra {
     }
 
     /**
+     * Validates the complete adjacency list before running Dijkstra.
+     * Invalid edges must be rejected even when they are in a component that
+     * cannot be reached from the requested source.
+     */
+    private static void validateGraph(ArrayList<Edge>[] graph) {
+        for (int vertex = 0; vertex < graph.length; vertex++) {
+            if (graph[vertex] == null) {
+                throw new IllegalArgumentException("Every graph vertex must have an adjacency list.");
+            }
+
+            for (Edge edge : graph[vertex]) {
+                if (edge == null) {
+                    throw new IllegalArgumentException("Graph adjacency lists cannot contain null edges.");
+                }
+                if (edge.dest < 0 || edge.dest >= graph.length) {
+                    throw new IllegalArgumentException("Every edge destination must be a valid graph vertex.");
+                }
+                if (edge.wt < 0) {
+                    throw new IllegalArgumentException("Dijkstra requires non-negative edge weights.");
+                }
+            }
+        }
+    }
+
+    /**
      * Returns shortest distances from source using Dijkstra's algorithm.
      * Edge weights must be non-negative. Time: O((V + E) log V).
      */
@@ -52,6 +77,7 @@ public class dijkstra {
         if (graph == null || source < 0 || source >= graph.length) {
             throw new IllegalArgumentException("Source must be a valid graph vertex.");
         }
+        validateGraph(graph);
 
         int[] dist = new int[graph.length];
         Arrays.fill(dist, Integer.MAX_VALUE);
@@ -69,10 +95,6 @@ public class dijkstra {
             }
 
             for (Edge edge : graph[current.node]) {
-                if (edge.wt < 0) {
-                    throw new IllegalArgumentException("Dijkstra requires non-negative edge weights.");
-                }
-
                 // Prevent integer overflow when adding a path weight.
                 if (current.dis > Integer.MAX_VALUE - edge.wt) {
                     continue;
@@ -91,8 +113,8 @@ public class dijkstra {
 
     // Kept as a printing wrapper for the original practice-program interface.
     public static void dijkstra(ArrayList<Edge>[] graph, boolean[] visit, int source) {
-        if (visit == null || visit.length != graph.length) {
-            throw new IllegalArgumentException("Visited array length must match the graph.");
+        if (graph == null || visit == null || visit.length != graph.length) {
+            throw new IllegalArgumentException("Graph and visited array must have the same size.");
         }
 
         int[] dist = shortestPaths(graph, source);
