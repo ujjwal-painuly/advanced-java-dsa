@@ -29,7 +29,7 @@ Java practice implementations for graph representations, traversal, connectivity
 - [topological.java](topological.java)
 - [alien.java](alien.java)
 - [aliendictionary.java](aliendictionary.java)
-- [courseseheduleiv.java](courseseheduleiv.java)
+- [Course Schedule IV draft](drafts/COURSE_SCHEDULE_IV_ATTEMPT.md)
 - [Sort Items Problem Notes](SORT_ITEMS_PROBLEM_NOTES.md)
 
 ## Other graph exercises and problem notes
