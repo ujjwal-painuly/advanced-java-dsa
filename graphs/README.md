@@ -34,7 +34,6 @@ Java practice implementations for graph representations, traversal, connectivity
 
 ## Other graph exercises and problem notes
 
-- [bank.java](bank.java)
 - [Graph Practice Roadmap](GRAPH_QUESTION_LIST.md)
 - [Additional Graph Practice Checklist](GRAPH_PRACTICE_CHECKLIST.md)
 - [loudandrich.java](loudandrich.java)
