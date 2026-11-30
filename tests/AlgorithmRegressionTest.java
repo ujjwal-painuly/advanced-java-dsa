@@ -49,6 +49,51 @@ public class AlgorithmRegressionTest {
         }
     }
 
+    private static void testDijkstraRejectsNegativeWeightsInDisconnectedComponent() {
+        @SuppressWarnings("unchecked")
+        ArrayList<dijkstra.Edge>[] graph = new ArrayList[4];
+        for (int i = 0; i < graph.length; i++) graph[i] = new ArrayList<>();
+
+        graph[0].add(new dijkstra.Edge(0, 1, 3));
+        graph[2].add(new dijkstra.Edge(2, 3, -4));
+
+        try {
+            dijkstra.shortestPaths(graph, 0);
+            throw new AssertionError("Dijkstra must validate negative edges in unreachable components too.");
+        } catch (IllegalArgumentException expected) {
+            // Expected: the complete graph must satisfy Dijkstra's preconditions.
+        }
+    }
+
+    private static void testDijkstraRejectsInvalidDestination() {
+        @SuppressWarnings("unchecked")
+        ArrayList<dijkstra.Edge>[] graph = new ArrayList[2];
+        graph[0] = new ArrayList<>();
+        graph[1] = new ArrayList<>();
+        graph[0].add(new dijkstra.Edge(0, 2, 1));
+
+        try {
+            dijkstra.shortestPaths(graph, 0);
+            throw new AssertionError("Dijkstra must reject an edge destination outside the graph.");
+        } catch (IllegalArgumentException expected) {
+            // Expected: invalid adjacency indexes must fail with a clear argument error.
+        }
+    }
+
+    private static void testDijkstraRejectsMissingAdjacencyList() {
+        @SuppressWarnings("unchecked")
+        ArrayList<dijkstra.Edge>[] graph = new ArrayList[2];
+        graph[0] = new ArrayList<>();
+        graph[1] = null;
+
+        try {
+            dijkstra.shortestPaths(graph, 0);
+            throw new AssertionError("Dijkstra must reject a missing adjacency list.");
+        } catch (IllegalArgumentException expected) {
+            // Expected: every vertex needs an initialized adjacency list.
+        }
+    }
+
     private static void testTreeDiameterEdgeCases() {
         assertEquals(0, diameterofbinarytree.diameter(null), "Empty tree diameter");
         assertEquals(0, diameterofbinarytree.diameter(new diameterofbinarytree.node(1)),
@@ -104,6 +149,9 @@ public class AlgorithmRegressionTest {
     public static void main(String[] args) {
         testDijkstraFromNonZeroSource();
         testDijkstraRejectsNegativeWeights();
+        testDijkstraRejectsNegativeWeightsInDisconnectedComponent();
+        testDijkstraRejectsInvalidDestination();
+        testDijkstraRejectsMissingAdjacencyList();
         testTreeDiameterEdgeCases();
         testRecursiveDfsOrderAndVisitedState();
         System.out.println("PASS: advanced graph and tree regression tests");
