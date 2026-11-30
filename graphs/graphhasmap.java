@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public void dfs(HashMap<String,PriorityQueue<String>> graph,String cur,Stack<String> st){
         // use the algorithm -> HIERHOLZER ALGORITHM;
